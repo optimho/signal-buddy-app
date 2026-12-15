@@ -26,17 +26,17 @@
     <h2>What it does</h2>
     <div class="grid">
       <div class="card"><h3>Live readings</h3><ul>
-        <li>Measures 4-20mA current to 0.001 mA</li>
-        <li>% of span, and output vs measured</li>
+        <li>Valve position in %, with the current to 0.001 mA</li>
+        <li>Measured position vs output</li>
         <li>Warnings outside 4–20 mA</li></ul></div>
-      <div class="card"><h3>Sets 4-20mA output</h3><ul>
-        <li>Any value from 3.600 to 20.400 mA, including under and over range</li>
-        <li>0.1 mA steps, a slider, or presets</li>
+      <div class="card"><h3>Sets the valve position</h3><ul>
+        <li>In %: presets 0, 25, 50, 75, 100, 1 % steps or a slider</li>
+        <li>Valve calibration: set 0 % and 100 % from the live reading</li>
         <li>Confirmed by the injector</li></ul></div>
       <div class="card"><h3>Valve trip test</h3><ul>
         <li>Trips the solenoid output and records the valve 2000 times a second</li>
         <li>Start, damping and closed times</li>
-        <li>Pass or fail against 600 ms, with the closing curve</li></ul></div>
+        <li>Pass or fail against 600 ms, with the closing curve in real valve position</li></ul></div>
       <div class="card"><h3>Logging</h3><ul>
         <li>Readings to CSV every 0.5–10 s</li>
         <li>Valve recordings saved as CSV</li>
@@ -45,10 +45,10 @@
   </section>
   <section>
     <h2>Use it on a computer</h2>
-    <p><strong>Signal Buddy Web</strong> does the same job in Google Chrome or Microsoft Edge on a
+    <p>The <strong>web version</strong> of Valve timing tester does the same job in Google Chrome or Microsoft Edge on a
     computer with Bluetooth (Windows, macOS, Linux or ChromeOS). There's nothing to download: open
     it, then install it from the browser if you like. After the first visit it also works offline.</p>
-    <p><a class="button" href="web/">Open Signal Buddy Web</a></p>
+    <p><a class="button" href="web/">Open the web version</a></p>
     <p class="small">The injector takes one connection at a time, so disconnect the phone app
     first. On Linux, Chrome needs <code>chrome://flags/#enable-experimental-web-platform-features</code>
     enabled. Firefox and Safari don't support Web Bluetooth.</p>
