@@ -20,4 +20,4 @@ This repo is part of the Signal Buddy project:
 
 - [signal-buddy](https://github.com/optimho/signal-buddy): Android app (Kotlin + Jetpack Compose) to control and monitor the injector over Bluetooth LE
 - [signal-buddy-app](https://github.com/optimho/signal-buddy-app): website and privacy policy for the Android app, and the hosted [Signal Buddy Web](https://optimho.github.io/signal-buddy-app/web/)
-- [4-20mA-injector](https://github.com/optimho/4-20mA-injector): Raspberry Pi Pico (FreeRTOS) firmware that injects 4-20mA, controlled over Bluetooth
+- [signal-buddy-interface](https://github.com/optimho/signal-buddy-interface): Raspberry Pi Pico (FreeRTOS) firmware that injects 4-20mA, controlled over Bluetooth
